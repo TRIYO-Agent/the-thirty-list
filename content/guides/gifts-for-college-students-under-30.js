@@ -8,9 +8,11 @@ module.exports = {
     { id: "pebble", why: "A slim, quiet Bluetooth mouse that slips into a laptop sleeve. Handy for a library or a crowded lecture hall, and it comes in a few colors." },
     { id: "iniu", why: "A slim 10,000mAh power bank with 45W fast charging, small enough for a jacket pocket. A practical gift for back-to-back classes or a day when every outlet is taken. This size is a common one to toss in a carry-on for the trip home." },
     { id: "ankerNano", why: "A tiny 30W fold-away USB-C wall charger for the dorm outlet that is always in demand. It usually sits in our Under $20 band, and it packs easily for a weekend trip." },
-    { id: "baseus", why: "A retractable USB-C to USB-C cable that will not knot in a backpack. It usually lands in our Under $15 band, and Forbes Vetted named it its best tech gift under $30." },
-    { id: "soundance", why: "A simple aluminum stand that lifts a 10 to 15.6 inch laptop and leaves space underneath for a keyboard or a notebook. It is a fixed height, not a folding travel stand, and it usually sits in our Under $30 band." },
+    { id: "baseus", why: "A retractable USB-C to USB-C cable that will not knot in a backpack. It usually lands in our Under $15 band." },
+    { id: "soundance", why: "A simple aluminum stand that lifts a 10 to 15.6 inch laptop about 6 inches and leaves space underneath for a keyboard or a notebook. It comes apart into 3 pieces with no tools, and it usually sits in our Under $30 band." },
     { id: "logitechC270", why: "A plug-and-play 720p webcam with a noise-reducing mic, for class calls on a laptop with a weak built-in camera. It uses USB-A, so a USB-C laptop may need a small adapter. It usually sits in our Under $20 band." },
+    { id: "ankerHub7", why: "A 7-in-1 USB-C hub with 4K 60Hz HDMI, USB-A and USB-C data ports, and pass-through charging, for a laptop that is short on ports." },
+    { id: "ugreen100w2", why: "Two braided 100W USB-C cables, so one stays at the dorm desk and one lives in the backpack." },
   ],
   intro: `
 <p>For the college student whose desk is a bed and whose charger is always missing: a quiet mouse for the library, a power bank for a long day, a tiny wall charger they can actually pack, and a stand or webcam for a better desk setup.</p>

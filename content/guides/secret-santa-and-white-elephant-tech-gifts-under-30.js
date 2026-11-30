@@ -6,7 +6,7 @@ module.exports = {
   date: "2026-11-16",
   picks: [
     { id: "imini2", why: "A tiny magnetic, rechargeable keychain light. It feels like a 'wait, what is that?' gift, then they actually use it. Easy to wrap, and it usually sits under $20." },
-    { id: "baseus", why: "A 100W retractable USB-C cable that pulls out and winds back in. Useful on day one, and it usually lands in our Under $15 band. Forbes Vetted called it its best tech gift under $30." },
+    { id: "baseus", why: "A 100W retractable USB-C cable that pulls out and winds back in. Useful on day one, and it usually lands in our Under $15 band." },
     { id: "earpods", why: "Simple wired USB-C earbuds with a remote and mic. A safe Secret Santa pick for anyone with a newer iPhone or another USB-C phone, usually under $20." },
     { id: "roku", why: "A straightforward way to add streaming apps to a TV, with a voice remote in the box. It just needs a TV with an HDMI port, which makes it an easy gift for a wide range of people. This is a sale pick, so it is not always under $30. Check the current price before you wrap it." },
     { id: "p30i", why: "True wireless earbuds with active noise cancelling and a pocket charging case, for iPhone or Android. A gift people will try to steal in a white elephant. This is also a sale pick, so confirm the price." },
