@@ -1,5 +1,5 @@
 module.exports = {
-  order: 2,
+  order: 4,
   slug: "stocking-stuffers-under-20",
   title: "Stocking Stuffers Under $20 (2026)",
   description: "Small tech stocking stuffers under $20 that get used in January: USB-C earbuds, a retractable cable, a fold-away charger, a keychain flashlight, a Matter smart plug, and a classic Casio watch.",

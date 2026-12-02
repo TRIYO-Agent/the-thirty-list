@@ -1,5 +1,5 @@
 module.exports = {
-  order: 4,
+  order: 6,
   slug: "gifts-for-college-students-under-30",
   title: "Gifts for College Students Under $30 (2026)",
   description: "Tech gifts under $30 for college students: a quiet Bluetooth mouse, a slim power bank, a fold-away USB-C charger, a retractable cable, an aluminum laptop stand, and a simple webcam for class calls.",

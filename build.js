@@ -121,7 +121,7 @@ function write(urlPath, html) {
   fs.writeFileSync(file, html);
 }
 
-const guides = fs.readdirSync(path.join(__dirname, "content/guides")).filter((f) => f.endsWith(".js")).map((f) => require(path.join(__dirname, "content/guides", f))).sort((a, b) => (a.order || 99) - (b.order || 99));
+const guides = fs.readdirSync(path.join(__dirname, "content/guides")).filter((f) => f.endsWith(".js")).map((f) => require(path.join(__dirname, "content/guides", f))).sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
 for (const g of guides) {
   if (!g.slug || !g.title || !g.description || !g.intro || !Array.isArray(g.picks) || !g.picks.length) throw new Error("Incomplete guide: " + (g.slug || "unknown"));
   for (const pick of g.picks) {
@@ -143,7 +143,7 @@ const home = `
     <p class="lede">${products.length} hand-picked gadgets from brands people trust, chosen because shoppers are really buying them this season. No filler, no junk drawer gifts.</p>
     <a class="btn btn-light" href="#gifts">See the gifts</a>
     <a class="btn btn-light" href="/guides/">Shop by person</a>
-    <a class="btn btn-light" href="/guides/cyber-monday-gifts-under-30/">Cyber Monday picks</a>
+    <a class="btn btn-light" href="/guides/last-minute-gifts-under-30/">Last-minute gifts</a>
   </div>
 </section>
 <section class="wrap guides-tease" aria-labelledby="guides-h">
@@ -168,7 +168,7 @@ ${products.map((p, i) => card(p, i)).join("\n")}
   <p class="bandnote"><strong>About the price bands:</strong> bands are general guides based on each item's usual price, not live prices. "Sale pick" means the item usually costs more than $30 and only dips under it during sales. ${esc(cfg.priceNote)}</p>
 </section>`;
 write("/", layout({ title: cfg.siteName, description: `${products.length} tech holiday gifts under $30, from earbuds and chargers to smart plugs and stocking stuffers. Hand-picked gadgets people actually want.`, urlPath: "/", body: home }));
-urls.push({ path: "/", lastmod: "2026-11-30" });
+urls.push({ path: "/", lastmod: "2026-12-02" });
 
 // Guides index
 const indexBody = `
@@ -176,16 +176,16 @@ const indexBody = `
   <p class="crumbs"><a href="/">Home</a> › Gift guides</p>
   <h1>Holiday gift guides under $30</h1>
   <p class="disclosure-inline">${esc(cfg.disclosure)} ${esc(cfg.priceNote)}</p>
-  <p class="intro">Short, honest lists for the person or occasion you are shopping for, drawn from the same ${products.length} gifts on <a href="/">The Thirty List</a>. Sale picks are flagged, because those are not always under $30.</p>
+  <p class="intro">Short, honest lists for the person or occasion you are shopping for, drawn from the same ${products.length} gifts on <a href="/">The Thirty List</a>. Prices change, so check Amazon before you buy.</p>
   <ul class="guide-cards">${guides.map(guideCard).join("")}</ul>
 </div>`;
 write("/guides/", layout({
   title: "Holiday Gift Guides Under $30",
-  description: "Tech gift guides under $30 for Cyber Monday, dad, college students, travelers, movie night, stocking stuffers, and Secret Santa or white elephant, all pulled from The Thirty List.",
+  description: "Tech gift guides under $30 for last-minute shoppers, coworkers, dad, college students, travelers, movie night, stocking stuffers, and Secret Santa or white elephant, all pulled from The Thirty List.",
   urlPath: "/guides/",
   body: indexBody,
 }));
-urls.push({ path: "/guides/", lastmod: "2026-11-30" });
+urls.push({ path: "/guides/", lastmod: "2026-12-02" });
 
 // Guide pages
 for (const g of guides) {

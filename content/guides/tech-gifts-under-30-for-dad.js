@@ -1,5 +1,5 @@
 module.exports = {
-  order: 1,
+  order: 3,
   slug: "tech-gifts-under-30-for-dad",
   title: "Tech Gifts Under $30 for Dad (2026)",
   description: "Practical tech gifts under $30 for dad: an AirTag for his keys, a tiny keychain flashlight, a fold-away USB-C charger, an official Apple 20W adapter, and a 30W car charger.",
